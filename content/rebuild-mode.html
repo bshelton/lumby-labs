@@ -1,0 +1,39 @@
+<h1>Rebuild Mode</h1>
+<p class="lead">Rebuild your gear on an existing account without emptying your bank. Choose what you can use on day one, then earn upgrades through drops or Grand Exchange purchases.</p>
+<p>In RuneLite’s Plugin Hub, search for <strong>Rebuild Mode</strong> by Lumby Labs and select <strong>Install</strong>. Enable RuneLite’s <strong>Loot Tracker</strong> so Rebuild Mode can see NPC drops.</p>
+<p><a href="#rules">Choose a rule</a> · <a href="#start">Start a run</a> · <a href="#gp">Track GP</a> · <a href="#goals">Set a goal</a> · <a href="#sync">Switch computers</a></p>
+
+<h2 id="rules">Can I buy my next upgrade?</h2>
+<p>Both rules let you use starting gear, confirmed gear drops and manual unlocks. The difference is what happens when you try to buy locked gear.</p>
+<ul>
+<li><strong>PvM rebuild</strong> lets you buy an upgrade with eligible GP, the money your run allows you to spend. You need enough to cover the whole offer. The plugin reserves that amount, then unlocks the item and deducts the actual cost when the first purchase fills. Cancelling releases unused GP.</li>
+<li><strong>Drop only</strong> keeps locked gear off limits at the Grand Exchange, even if you have enough eligible GP.</li>
+</ul>
+<p>By default, <strong>All locked gear</strong> blocks restricted buy confirmations while leaving ammunition and ordinary supplies available. To block attempts to equip locked gear you already own, turn on <strong>Block locked gear</strong> in plugin settings.</p>
+
+<h2 id="start">Start a run</h2>
+<ol>
+<li>Log in and click the gold lock with the green arrow in the RuneLite toolbar. Select <strong>Open dashboard</strong>, then <strong>Start run</strong>.</li>
+<li>Choose your rule and starting eligible GP. Leave it at zero to start from scratch or enter <strong>1m</strong> for 1,000,000 GP. Scanning your bank won’t add coins to this balance.</li>
+<li>Pick your starting gear. Scan your open bank, inventory, equipment or achievement diaries, then check the items you want to allow. For the Collection Log, open the log and click its search icon before selecting <strong>Scan</strong>. You can also scan individual pages. Check the results for missing items.</li>
+<li>Select <strong>Review run</strong>, check your gear and balance, then select <strong>Start run</strong>. Starting another run archives the previous one.</li>
+</ol>
+<p>Forgot a reward? Open <strong>Equipment</strong> to scan quest or diary rewards. Check that you’ve claimed each item before confirming. You can also unlock or re-lock an individual item and leave a note explaining why.</p>
+
+<h2 id="gp">How does Slayer loot become eligible GP?</h2>
+<p>Say you pick up rune claws on a Slayer task. The loot estimate appears before you sell them. Here’s when your balance changes.</p>
+<ol>
+<li><strong>Pick up the drop.</strong> With <strong>Auto-confirm pickups</strong> enabled, the plugin matches your Take action and inventory gain to a single observed drop. A match unlocks the claws and records them as eligible loot. Matched coin drops add GP immediately.</li>
+<li><strong>Sell the claws.</strong> If the offer fills in one step while you’re online, collect the proceeds. When the sold slot clears, the plugin credits the coin amount it saw and reports it in chat. You need enough confirmed loot at the time of the sale.</li>
+<li><strong>Check Finances if the balance hasn’t changed.</strong> For split sales or a missed payout, select the sale and choose <strong>Review</strong>. Enter only what you collected after tax for that fill. Dismiss sales that include old bank stock.</li>
+</ol>
+<div class="note"><p><strong>Missing a pickup?</strong> Open <strong>Review → Awaiting review</strong> and use <strong>Confirm pickup</strong> for the quantity you took. For manually confirmed coins, use <strong>Eligible loot → Credit coins</strong> unless you’ve already recorded them.</p></div>
+
+<h2 id="goals">Set a goal and start a grind</h2>
+<p>A goal is an item on your wishlist. A grind is the one goal you’re working on now. In <strong>Equipment</strong>, check <strong>Drop sources</strong> for monsters and drop rates, then select <strong>Add goal</strong>. The offline list can miss conditional drops.</p>
+<p>Open <strong>Goals</strong> to choose a source, set a kill count or GP target and start the grind. For example, select Vyrewatch Sentinel for a Blood shard to count kills even when the shard doesn’t drop. Pause the grind to hide the progress overlay.</p>
+
+<h2 id="sync">Continue on another computer</h2>
+<p>Use the same RuneLite account and RuneScape character on both computers with Rebuild Mode 0.3.1 or later. Open the run on the original computer first. RuneLite syncs your history, including notes. Log out and close RuneLite normally, then check your unlocks, GP and goals on the second computer.</p>
+<p><strong>If the run is missing, don’t start a new one.</strong> Check your account and sidebar warnings, then restart RuneLite online. If sync pauses because the histories conflict, play only on the original computer until the conflict is resolved.</p>
+<p><a href="https://github.com/bshelton/rebuild-mode/blob/main/docs/guide.md">Detailed player guide</a> · <a href="https://runelite.net/plugin-hub/show/rebuild-mode">Plugin Hub listing</a> · <a href="https://github.com/bshelton/rebuild-mode/issues">Get help or report a bug</a></p>
