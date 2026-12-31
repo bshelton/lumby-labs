@@ -39,9 +39,12 @@ The site renders the latest 90 observations as a chart and all observations in a
 
 The Pages workflow collects at 12:23 UTC daily (GitHub may delay scheduled runs).
 Run **Publish site → Run workflow** in Actions to collect manually and deploy.
-The same job commits the snapshot and deploys, so it does not depend on a bot
-commit triggering another workflow. A failed collection leaves the published
-site unchanged; check the last-collected timestamp and workflow failures.
+The build job commits the snapshot and uploads the checked site. A separate
+Pages job deploys that upload and retries once after 30 seconds on failure.
+If both attempts fail, use **Re-run failed jobs** within three days of upload
+to redeploy without collecting another snapshot. After the artifact expires,
+use **Run workflow** to build a fresh site. A failed collection leaves the
+published site unchanged.
 
 Local checks: `python3 -m unittest discover -s tests`, `python3 build.py`,
 `python3 check.py`. Use `python3 trends.py` to collect a real observation.
